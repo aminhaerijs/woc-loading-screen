@@ -2,7 +2,7 @@
 
 A browser recreation of the animated **LOADING** text from *Crash Bandicoot: The Wrath of Cortex* — blocky orange 3D letters that reveal letter-by-letter, blink, hold, and loop.
 
-![Loading screen preview](./screenshot.png)
+![Loading screen animation](./loading.gif)
 
 ## Features
 
@@ -22,13 +22,21 @@ npx serve .
 
 Use the language buttons at the bottom to switch between regional loading text.
 
+To regenerate the preview GIF:
+
+```bash
+npm install
+node scripts/capture-gif.mjs
+```
+
 ## Project structure
 
 ```
 ├── index.html      # Page shell
 ├── styles.css      # 3D orange lettering and layout
-├── main.js         # Animation logic and language picker
-└── screenshot.png  # Preview image
+├── main.js              # Animation logic and language picker
+├── loading.gif          # Animated preview
+└── scripts/capture-gif.mjs  # Regenerate the preview GIF
 ```
 
 ## How it works

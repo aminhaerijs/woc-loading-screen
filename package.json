@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "gifenc": "^1.0.3",
+    "playwright": "^1.52.0",
+    "pngjs": "^7.0.0"
+  }
+}
