@@ -84,14 +84,9 @@ function renderLoadingText(container, text, visibleCount) {
   }
 }
 
-function getCycleLength(text) {
-  return (text.length - 1) * CHAR_REVEAL_STEP + END_EXTRA;
-}
-
 function startLoadingScreen() {
   const textElement = document.getElementById("text");
   const pickerElement = document.getElementById("lang-picker");
-  const captureMode = new URLSearchParams(location.search).has("capture");
 
   let languageIndex = 0;
   let frame = 0;
@@ -115,19 +110,6 @@ function startLoadingScreen() {
 
   createLanguagePicker(pickerElement, setLanguage);
   setLanguage(0);
-
-  if (captureMode) {
-    window.__loadingCapture = {
-      setFrame(nextFrame) {
-        frame = nextFrame;
-        update();
-      },
-      getCycleLength() {
-        return getCycleLength(LOADING_TEXTS[languageIndex]);
-      },
-    };
-    return;
-  }
 
   const tick = (now) => {
     if (now - lastTick >= FRAME_MS) {

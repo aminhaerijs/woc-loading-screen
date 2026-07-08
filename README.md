@@ -22,21 +22,13 @@ npx serve .
 
 Use the language buttons at the bottom to switch between regional loading text.
 
-To regenerate the preview GIF:
-
-```bash
-npm install
-node scripts/capture-gif.mjs
-```
-
 ## Project structure
 
 ```
-├── index.html      # Page shell
-├── styles.css      # 3D orange lettering and layout
-├── main.js              # Animation logic and language picker
-├── loading.gif          # Animated preview
-└── scripts/capture-gif.mjs  # Regenerate the preview GIF
+├── index.html   # Page shell
+├── styles.css   # 3D orange lettering and layout
+├── main.js      # Animation logic and language picker
+└── loading.gif  # Animated preview
 ```
 
 ## How it works
