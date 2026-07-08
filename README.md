@@ -1,6 +1,12 @@
+<div align="center">
+
+<img src="./crash-head.png" alt="Crash Bandicoot" width="72" />
+
 # Wrath of Cortex Loading Screen
 
 A browser recreation of the animated **LOADING** text from *Crash Bandicoot: The Wrath of Cortex* — blocky orange 3D letters that reveal letter-by-letter, blink, hold, and loop.
+
+</div>
 
 ![Loading screen animation](./loading.gif)
 
@@ -25,10 +31,11 @@ Use the language buttons at the bottom to switch between regional loading text.
 ## Project structure
 
 ```
-├── index.html   # Page shell
-├── styles.css   # 3D orange lettering and layout
-├── main.js      # Animation logic and language picker
-└── loading.gif  # Animated preview
+├── index.html     # Page shell
+├── styles.css     # 3D orange lettering and layout
+├── main.js        # Animation logic and language picker
+├── crash-head.png # Small logo
+└── loading.gif    # Animated preview
 ```
 
 ## How it works
